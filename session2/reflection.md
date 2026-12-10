@@ -1,7 +1,7 @@
 # Session 2 Reflection
 
-1. **Why do merge conflicts happen, and how can teams minimize them?**
-   Merge conflicts happen when two branches modify the same lines of a file (or one deletes a file another edits) from a common ancestor commit, preventing Git from automatically deciding which version to keep. Teams minimize conflicts by keeping feature branches short-lived, pulling `main` frequently, and dividing tasks so developers avoid editing the same files simultaneously.
+1. Why do merge conflicts happen, and how can teams avoid them?
+Merge conflicts happen when two branches edit the same lines of a file, or when one branch deletes a file that another branch changes, so Git cannot tell which version to keep. Teams can keep conflicts low by working on small branches, pulling changes from main often, and splitting up tasks so people are not editing the same files at the same time.
 
-2. **How does the Issue → Branch → Pull Request → Review → Merge workflow enforce change control?**
-   Starting with an Issue records why a change is needed before any code is written, while isolating work on a dedicated branch protects the `main` baseline. Requiring a Pull Request with peer review comments and linking `Closes #<issue>` ensures every merged change is inspected, approved, and traceable back to an authorized request.
+2. How does the issue -> branch -> pull request -> review -> merge flow help control changes?
+Starting with an issue gives a clear reason before any work begins, and using a separate branch keeps unfinished work off main. A pull request lets you review the changes and link "Closes #<issue>", so every change merged into main is checked and easy to trace later.
